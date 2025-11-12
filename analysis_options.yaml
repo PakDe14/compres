@@ -1,0 +1,23 @@
+include: package:flutter_lints/flutter.yaml
+
+linter:
+  rules:
+    # Tambahan aturan yang direkomendasikan
+    prefer_const_constructors: true
+    prefer_const_literals_to_create_immutables: true
+    avoid_print: true
+    sort_constructors_first: true
+    always_use_package_imports: true
+    unnecessary_this: true
+    prefer_single_quotes: true
+    avoid_unnecessary_containers: true
+    depend_on_referenced_packages: false
+
+analyzer:
+  exclude:
+    - "**/*.g.dart"
+    - "**/*.freezed.dart"
+  errors:
+    missing_required_param: error
+    missing_return: error
+    invalid_use_of_protected_member: warning
